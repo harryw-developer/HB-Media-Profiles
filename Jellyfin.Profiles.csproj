@@ -1,0 +1,45 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <AssemblyName>Jellyfin.Profiles</AssemblyName>
+    <RootNamespace>Jellyfin.Profiles</RootNamespace>
+    <Version>1.5.1</Version>
+    <!-- Jellyfin requires a purely numeric assembly version, so any pre-release label lives
+         here instead. The plugin reports this string in the API and the dashboard badge, and
+         the settings page shows a pre-release notice whenever it matches -beta/-alpha/-rc.
+         STABLE RELEASE: no suffix. Append "-beta" here (and only here) to mark a build as
+         pre-release; nothing else needs changing. -->
+    <InformationalVersion>1.5.1</InformationalVersion>
+    <IncludeSourceRevisionInInformationalVersion>false</IncludeSourceRevisionInInformationalVersion>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Jellyfin.Controller" Version="10.11.5">
+      <PrivateAssets>all</PrivateAssets>
+      <ExcludeAssets>runtime</ExcludeAssets>
+    </PackageReference>
+    <PackageReference Include="Jellyfin.Model" Version="10.11.5">
+      <PrivateAssets>all</PrivateAssets>
+      <ExcludeAssets>runtime</ExcludeAssets>
+    </PackageReference>
+    <PackageReference Include="Jellyfin.Common" Version="10.11.5">
+      <PrivateAssets>all</PrivateAssets>
+      <ExcludeAssets>runtime</ExcludeAssets>
+    </PackageReference>
+  </ItemGroup>
+
+  <ItemGroup>
+    <Compile Remove="scratch\**" />
+    <EmbeddedResource Remove="scratch\**" />
+    <None Remove="scratch\**" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="Web/profilesDashboard.html" />
+    <EmbeddedResource Include="Web/profiles.js" />
+  </ItemGroup>
+
+</Project>
