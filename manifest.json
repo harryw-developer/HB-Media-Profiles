@@ -13,7 +13,7 @@
         "changelog": "**HB Media build**\n\n- The profile picker greets you with **Welcome To HB Media** and the line \"Please select your profile below.\", in place of \"Who's Watching?\".\n- The HB Media logo sits above the greeting on the profile picker.\n- The startup toggle now reads \"Ask which profile on startup\", matching the new wording.\n\nEverything else is Bonfire 1.5.0 by AHouseOfBards, unchanged.",
         "targetAbi": "10.11.0.0",
         "sourceUrl": "https://github.com/harryw-developer/HB-Media-Profiles/releases/download/v1.5.1/Jellyfin.Profiles.zip",
-        "checksum": "0",
+        "checksum": "7c5ea6c3042badf89ba05ef825eb7b22",
         "timestamp": "2026-08-27T00:00:00Z"
       }
     ]
